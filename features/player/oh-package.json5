@@ -1,0 +1,8 @@
+{
+  "name": "@cloud/player",
+  "version": "1.0.0",
+  "main": "Index.ets",
+  "dependencies": {
+    "@cloud/commons": "file:../../commons"
+  }
+}

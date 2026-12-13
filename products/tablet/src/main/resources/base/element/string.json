@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "云间音乐实训应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "云间音乐"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "云间音乐"
+    }
+  ]
+}

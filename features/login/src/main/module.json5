@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "login",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ]
+  }
+}

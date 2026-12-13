@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "shell",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ]
+  }
+}

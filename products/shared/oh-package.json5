@@ -1,0 +1,11 @@
+{
+  "name": "@cloud/shell",
+  "version": "1.0.0",
+  "main": "Index.ets",
+  "dependencies": {
+    "@cloud/commons": "file:../../commons",
+    "@cloud/login": "file:../../features/login",
+    "@cloud/home": "file:../../features/home",
+    "@cloud/player": "file:../../features/player"
+  }
+}
